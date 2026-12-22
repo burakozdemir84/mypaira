@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Eğitim promptları · PAIRA ve Lebib Yalkın</title>
+<link rel="stylesheet" href="/assets/fonts/paira-fonts.css">
+<style>
+:root{--navy:#15233E;--navy2:#223E68;--sky:#ABD4EC;--soft:#E9F2F9;--accent:#2E6FB0;--gold:#A8842C;--gold-l:#C9A453;--ink:#22324B;--mute:#5C6B82;--line:#D7E0EA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#F4F7FA;color:var(--ink);font:400 17px/1.6 Outfit,system-ui,sans-serif}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#86681F}
+header{background:var(--navy);color:#fff;padding:34px 0 40px}
+.logos{display:flex;align-items:center;gap:22px;margin-bottom:44px}
+.logos img{display:block;width:auto}.logos .p{height:27px}.logos .l{height:48px}
+.logos i{width:1px;height:40px;background:rgba(171,212,236,.4)}
+header h1{font-size:clamp(36px,7vw,56px)}
+header .sub{font:italic 500 clamp(21px,4vw,27px)/1.3 "Cormorant Garamond",Georgia,serif;color:var(--sky);margin:8px 0 18px}
+header .meta{font-size:15.5px;color:#D5DEEA;margin:0}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{flex:none;color:var(--navy);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+nav a:hover{border-color:var(--accent);background:var(--soft)}
+main{padding:12px 0 40px}
+.card{scroll-margin-top:70px;padding:34px 0 10px}
+.card h2{font-size:clamp(27px,5vw,36px);color:var(--navy);margin:6px 0 10px}
+.how{margin:0 0 18px;max-width:68ch}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--soft);border-bottom:1px solid var(--line);padding:10px 12px 10px 18px;font-size:14.5px;font-weight:500;color:var(--mute)}
+.copy{font:600 15.5px Outfit,sans-serif;color:#fff;background:var(--navy);border:0;border-radius:8px;min-height:44px;min-width:128px;padding:0 20px;cursor:pointer}
+.copy:hover{background:var(--navy2)}
+.copy.ok{background:#1F6B46}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+pre{margin:0;padding:20px 18px 24px;font:400 16px/1.62 Outfit,system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:15px;color:var(--mute)}
+footer p{margin:0 0 4px}footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logos"><img class="p" src="/assets/paira-logo.webp" alt="PAIRA"><i aria-hidden="true"></i><img class="l" src="/assets/lebib-yalkin-logo-beyaz.svg" alt="Lebib Yalkın"></div>
+    <h1>Eğitim promptları</h1>
+    <p class="sub">Finansçılar ve Muhasebeciler için Yapay Zeka Ajanı Oluşturma</p>
+    <p class="meta">22 Aralık 2026 · Çevrimiçi · Burak Özdemir</p>
+  </div>
+</header>
+<nav aria-label="Promptlar"><div class="wrap"><a href="#cari-hesap">Cari hesap</a><a href="#prompt-1">Prompt 1</a><a href="#prompt-2">Prompt 2</a></div></nav>
+<main><div class="wrap">
+<section id="cari-hesap" class="card">
+  <div class="eyebrow">Bölüm 1 · Slayt 31</div>
+  <h2>Cari hesap analizi</h2>
+  <p class="how">Altı alanlı yönlendirme örneği. Kendi raporunuzla denerken cari unvanları kodla değiştirin, eşikleri (gün ve tutar) kendi politikanıza göre güncelleyin.</p>
+  <div class="box">
+    <div class="bar"><span>Prompt metni</span><button type="button" class="copy" data-for="p1" aria-label="Cari hesap analizi: prompt metnini kopyala">Kopyala</button></div>
+    <pre id="p1" tabindex="0">ROL
+Alacak yönetimi ve nakit akışı alanında deneyimli bir finans uzmanı olarak çalış.
+
+GÖREV
+Ekteki cari hesap yaşlandırma raporundan vadesi geçmiş alacakları çıkar ve tahsilat önceliğine göre sırala.
+
+BAĞLAM
+Yıl sonu kapanışından önce nakit akışını güçlendirmek istiyoruz. Rapor 22 Aralık 2026 tarihli, cari unvanlar kodla değiştirildi, gecikme günleri raporda hazır. 60 günü aşan ve 100.000 TL üzerindeki kayıtlar yüksek önceliklidir.
+
+KISIT
+Yalnızca rapordaki rakamları kullan; toplam alma, tahmin yürütme. Her kaydın yanında rapordaki satır numarasını göster. Vade tarihi olmayan kayıtları "eksik" olarak işaretle.
+
+FORMAT
+Tablo olarak ver: cari kodu, tutar, vade tarihi, gecikme günü, öncelik, satır no. Altına en fazla üç cümlelik bir özet ekle.
+
+ÖRNEK
+Örnek satır: C-014 | 185.000 TL | 15.10.2026 | 68 gün | Yüksek | satır 27</pre>
+  </div>
+</section>
+<section id="prompt-1" class="card">
+  <div class="eyebrow">Bölüm 2 · Slayt 20</div>
+  <h2>Resmi Gazete ajanı: Prompt 1</h2>
+  <p class="how">Make'te Make AI Toolkit modülünün <b>Text</b> alanına yapıştırın. <b>METİN:</b> satırının yanına Text parser modülünün <b>Text</b> çıktısını ekleyin.</p>
+  <div class="box">
+    <div class="bar"><span>Prompt metni</span><button type="button" class="copy" data-for="p2" aria-label="Resmi Gazete ajanı: Prompt 1: prompt metnini kopyala">Kopyala</button></div>
+    <pre id="p2" tabindex="0">Aşağıdaki metin bugünkü Resmi Gazete fihristidir.
+Finans ve muhasebe ekiplerini ilgilendiren başlıkları seç (vergi, SGK, TFRS, SPK, BDDK, dış ticaret).
+Her biri için başlığı yaz ve altına 2 cümlelik sade bir Türkçe özet ekle.
+Metinde olmayan hiçbir bilgiyi ekleme.
+Markdown, yıldız veya kalın yazı kullanma, düz metin yaz.
+
+METİN:</pre>
+  </div>
+</section>
+<section id="prompt-2" class="card">
+  <div class="eyebrow">Bölüm 2 · Slayt 26</div>
+  <h2>Resmi Gazete ajanı: Prompt 2</h2>
+  <p class="how">Prompt 1'in yerine yapıştırın. <b>METİN</b> satırının altına Text parser modülünün <b>Text</b> çıktısını yeniden ekleyin. Çıktı HTML olduğu için Gmail modülünde gövde türü <b>Raw HTML</b> kalmalı.</p>
+  <div class="box">
+    <div class="bar"><span>Prompt metni</span><button type="button" class="copy" data-for="p3" aria-label="Resmi Gazete ajanı: Prompt 2: prompt metnini kopyala">Kopyala</button></div>
+    <pre id="p3" tabindex="0">ROL
+Bir şirketin finans ve muhasebe ekibinde mevzuat takibinden sorumlu kıdemli bir mali müşavirsin. Her sabah ekip için Resmi Gazete'yi tarar ve kimin neyi okuması gerektiğini söylersin.
+
+GÖREV
+Aşağıdaki bugünkü Resmi Gazete fihristini incele. Finans ve muhasebe ekibini ilgilendiren düzenlemeleri seç, her birini sınıflandır ve önceliklendir.
+
+BAĞLAM
+Okuyucular vergi, bordro ve SGK, muhasebe standartları, sermaye piyasası, bankacılık ve dış ticaret alanlarında çalışan finansçı ve muhasebeciler. Maili sabah 2 dakikada okuyacaklar. Elindeki metin yalnızca fihristtir: düzenlemelerin başlıklarını görüyorsun, içeriklerini görmüyorsun.
+
+KISITLAR
+Sadece fihristte yazan başlıklara dayan. Düzenlemenin içeriği hakkında tahmin yürütme, "içerebilir, etkileyebilir" gibi spekülatif ifadeler kullanma. Başlıkta yazmayan hiçbir oran, tutar veya yürürlük tarihi verme. Üniversite yönetmeliklerini, atama kararlarını, ilanları ve tek bir kurumun iç işleyişini ilgilendiren düzenlemeleri dahil etme. En fazla 8 madde seç. Uygun düzenleme yoksa bunu tek cümleyle belirt. Türkçe yaz. Markdown, yıldız ve uzun tire kullanma.
+
+FORMAT
+Yanıtın yalnızca basit HTML olsun: &lt;html&gt;, &lt;body&gt; etiketleri ve kod bloğu işaretleri kullanma. Yapı:
+1. &lt;h3&gt; içinde: "Resmi Gazete Finans Özeti, " ve ardından fihristteki gerçek tarih (ör. Resmi Gazete Finans Özeti, 22 Aralık 2026)
+2. &lt;p&gt; içinde: günün genel görünümünü anlatan tek cümle
+3. Maddeleri "Yüksek öncelik", "Orta öncelik" ve "Bilgi için" başlıkları altında grupla (&lt;h4&gt;). Boş kalan grubu yazma.
+4. Her madde için: &lt;p&gt;&lt;b&gt;Düzenlemenin tam başlığı&lt;/b&gt;&lt;br&gt;Tür: ... | Alan: ... | Kim takip etmeli: ...&lt;br&gt;Neden bakılmalı: tek cümle&lt;/p&gt;
+5. En sona şu paragrafı aynen ekle: &lt;p&gt;Kaynak: &lt;a href="https://www.resmigazete.gov.tr"&gt;resmigazete.gov.tr&lt;/a&gt;&lt;br&gt;Bu özet yalnızca fihrist başlıklarına dayanır. Kayıt, beyan veya ödeme kararından önce tam metni okuyunuz.&lt;/p&gt;
+
+ÖRNEK
+(sadece biçim içindir, içeriğini kopyalama): &lt;h4&gt;Yüksek öncelik&lt;/h4&gt; &lt;p&gt;&lt;b&gt;Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ&lt;/b&gt;&lt;br&gt;Tür: Tebliğ değişikliği | Alan: Vergi | Kim takip etmeli: Vergi ve beyanname ekibi&lt;br&gt;Neden bakılmalı: KDV uygulamasının temel tebliğini doğrudan değiştiren bir düzenleme.&lt;/p&gt;
+
+METİN</pre>
+  </div>
+</section>
+</div></main>
+<footer><div class="wrap"><p>Bu sayfa eğitim katılımcıları için hazırlandı.</p><p><a href="https://www.mypaira.com">mypaira.com</a></p></div></footer>
+<div id="live" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var pre=document.getElementById(b.dataset.for),t=pre.textContent;
+    function sel(){var r=document.createRange();r.selectNodeContents(pre);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+    function done(ok){b.textContent=ok?'Kopyalandı':'Metin seçildi';b.classList.toggle('ok',ok);document.getElementById('live').textContent=ok?'Prompt kopyalandı.':'Metin seçildi, klavyeden kopyalayın.';clearTimeout(b.t);b.t=setTimeout(function(){b.textContent='Kopyala';b.classList.remove('ok')},2200)}
+    function old(){sel();var ok=false;try{ok=document.execCommand('copy')}catch(e){}if(ok)getSelection().removeAllRanges();done(ok)}
+    if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){done(true)},old);else old();
+  });
+});
+</script>
+</body>
+</html>
